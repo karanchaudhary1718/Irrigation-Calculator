@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Irrigation Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>💧 Irrigation Calculator</h1>
+    <p>Crop aur soil ke hisab se paani ka calculation</p>
+
+    <label>Crop Type</label>
+    <select id="crop">
+      <option value="">Select Crop</option>
+      <option value="wheat">Wheat</option>
+      <option value="rice">Rice</option>
+      <option value="maize">Maize</option>
+      <option value="sugarcane">Sugarcane</option>
+      <option value="cotton">Cotton</option>
+      <option value="vegetables">Vegetables</option>
+      <option value="fruits">Fruits</option>
+      <option value="pulses">Pulses</option>
+      <option value="oilseeds">Oilseeds</option>
+      <option value="millets">Millets</option>
+      <option value="tea">Tea</option>
+      <option value="coffee">Coffee</option>
+      <option value="tobacco">Tobacco</option>
+      <option value="sugarbeet">Sugar Beet</option>
+      <option value="patato">Potato</option>
+    </select>
+
+    <label>Soil Type</label>
+    <select id="soil">
+      <option value="">Select Soil</option>
+      <option value="sandy">Sandy</option>
+      <option value="loamy">Loamy</option>
+      <option value="clay">Clay</option>
+      <option value="Alluvial">Alluvial</option>
+      <option value="peaty & Marshy">Peaty & Marshy</option>
+      <option value="saline & Alkaline">Saline & Alkaline</option>
+      <option value="chalky">Chalky</option>
+      <option value="laterite">Laterite</option>
+      <option value="red & Yellow">Red & Yellow</option>
+      <option value="silty">Silty</option>
+      <option value="forest">Forest</option>
+      <option value="mountainous">Mountainous</option>
+      <option value="desert">Desert</option>
+      <option value="Black Soil">Black Soil</option>
+      <option value="Red & Yellow Soil">Red & Yellow Soil</option>
+      <option value="Laterite Soil">Laterite Soil</option>
+      <option value="Arid Soil">Arid Soil</option>
+    </select>
+
+    <label>Weather Condition</label>
+    <select id="weather">
+      <option value="">Select Weather</option>
+      <option value="hot">Hot</option>
+      <option value="normal">Normal</option>
+      <option value="cool">Cool</option>
+    </select>
+
+    <label>Land Area (Acre)</label>
+    <input type="number" id="area" placeholder="Enter area in acre">
+
+    <button onclick="calculateIrrigation()">Calculate</button>
+
+    <div id="result"></div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
